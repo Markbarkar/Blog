@@ -1,0 +1,9 @@
+const headerNavLinks = [
+  { href: '/', title: '首页' },
+  { href: '/blog', title: '博客' },
+  { href: '/tags', title: '话题' },
+  { href: '/projects', title: '项目' },
+  { href: '/about', title: '关于' },
+]
+
+export default headerNavLinks
